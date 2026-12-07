@@ -10,7 +10,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Unpack project
-        run: unzip -o RaspisanieWidget.zip
+        run: unzip -o README_RU.zip
 
       - uses: actions/setup-java@v4
         with:
